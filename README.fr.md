@@ -2,7 +2,7 @@
 
 **MWC du 1er au 4 mars 2027. Dans les mêmes halls : ICE du 18 au 20 janvier, ISE du 2 au 5 février, KubeCon du 15 au 18 mars, Seafood Expo du 20 au 22 avril.**
 
-Vous n'êtes pas obligé de dormir à Barcelone même. Le salon a sa propre gare, Europa | Fira, d'où partent des trains directs vers des villes auxquelles peu de visiteurs pensent : Cornellà est à 7 minutes, Sant Boi à 12 et Sant Andreu de la Barca à 26. Du lundi au jeudi, le dernier quitte le salon à 0 h 06 : vous pouvez donc encore dîner en ville. Avec un billet du MWC, le trajet jusqu'à Cornellà et Sant Boi est gratuit.
+Vous n'êtes pas obligé de dormir à Barcelone même. Le salon a sa propre gare, Europa | Fira, d'où partent des trains directs vers des villes auxquelles peu de visiteurs pensent : Almeda à Cornellà est à 7 minutes, Sant Boi à 12 et Sant Andreu de la Barca à 26. Du lundi au jeudi, le dernier quitte le salon à 0 h 06 : vous pouvez donc encore dîner en ville. Avec un billet du MWC, le trajet jusqu'à Cornellà et Sant Boi est gratuit.
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe. Les sources sont à la fin.
 
@@ -12,18 +12,18 @@ Cette page en : [English](README.md) | [Deutsch](README.de.md) | [Nederlands](RE
 
 ## La distance de chaque ville au salon et le dernier train
 
-Le train direct le plus rapide depuis la gare du salon et le dernier du soir, d'après les horaires de la compagnie pour le MWC. Les jours des autres salons, les derniers trains sont les mêmes.
+Le train direct le plus rapide depuis la gare du salon et le dernier du soir, d'après les horaires de la compagnie pour le MWC. Les horaires du vendredi sont ceux du 5 février, dernier jour de l’ISE.
 
-| Ville | Train direct depuis le salon | Dernier train, du lundi au jeudi |
-| --- | --- | --- |
-| L'Hospitalet de Llobregat | Les halls sont ici, à pied ou en métro |  |
-| Barcelone | 5 min · Trains depuis la Plaça d'Espanya, métro 1 et 3 | 00:11 |
-| Cornellà de Llobregat | 7 min | 00:06 |
-| Sant Boi de Llobregat | 12 min | 00:06 |
-| Sant Andreu de la Barca | 26 min | 00:06 |
-| Martorell | 33 min | 00:06 |
-| Manresa | 1 h 15 min | 22:36 |
-| Igualada | 1 h 22 min | 22:06 |
+| Ville | Train direct depuis le salon | Dernier train, du lundi au jeudi | Le vendredi |
+| --- | --- | --- | --- |
+| L'Hospitalet de Llobregat | Les halls sont ici, à pied ou en métro |  |  |
+| Barcelone | 5 min · Trains depuis la Plaça d'Espanya, métro 1 et 3 | 00:11 | 02:20 |
+| Cornellà de Llobregat | 7 min · Almeda (7 min), Cornellà Riera (9 min) | 00:06 | 02:06 |
+| Sant Boi de Llobregat | 12 min | 00:06 | 02:06 |
+| Sant Andreu de la Barca | 26 min | 00:06 | 01:26 |
+| Martorell | 33 min · Martorell Central | 00:06 | 01:26 |
+| Manresa | 1 h 15 min · Manresa-Alta | 22:36 | 22:36 |
+| Igualada | 1 h 22 min | 22:06 | 22:06 |
 
 ## Ce que les hôtels disent sur leur propre site
 
@@ -48,7 +48,7 @@ Le 30 décembre 2026, nous avons lu les sites de 31 hôtels et groupes hôtelier
 
 **Le train est-il vraiment gratuit pendant le MWC ?** Oui, dans la zone 1. Chaque visiteur avec un billet du MWC reçoit un titre de transport pour le métro, les bus de la ville et ces trains, avec un trajet depuis ou vers l'aéroport. La zone 1 va jusqu'à Cornellà et Sant Boi. Au-delà de Sant Boi, il faut un billet de train.
 
-**Les trains sont-ils fréquents ?** Entre 17 h et 20 h, quand les halls se vident, 42 partent vers Cornellà et Sant Boi et 24 vers Sant Andreu de la Barca et Martorell. Le matin, le premier vers le salon part de Martorell à 5 h 01, de Sant Boi à 5 h 02 et de Cornellà à 5 h 05.
+**Les trains sont-ils fréquents ?** Entre 17 h et 20 h, quand les halls se vident, 42 partent vers Cornellà et Sant Boi et 24 vers Sant Andreu de la Barca et Martorell. Le matin, le premier vers le salon part de Martorell à 5 h 01, de Sant Boi à 5 h 02 et de Cornellà Riera à 5 h 05. Il marque un arrêt à Almeda à 5 h 07.
 
 **Puis-je encore dîner en ville ?** Oui. Du lundi au jeudi, le dernier train direct quitte la Plaça d'Espanya à minuit et s'arrête au salon, à Cornellà, Sant Boi, Sant Andreu de la Barca et Martorell. Le vendredi 5 février, pendant l'ISE, il y en a jusqu'à 2 h vers Cornellà et Sant Boi. Pour Manresa et Igualada, il faut partir à 22 h 30 et 22 h au plus tard.
 
