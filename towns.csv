@@ -1,9 +1,9 @@
-town,minutes_by_train_from_the_fair,last_train_back,read_on
-L'Hospitalet de Llobregat,0,,2026-12-30
-Barcelona,5,00:11,2026-12-30
-Cornellà de Llobregat,7,00:06,2026-12-30
-Sant Boi de Llobregat,12,00:06,2026-12-30
-Sant Andreu de la Barca,26,00:06,2026-12-30
-Martorell,33,00:06,2026-12-30
-Manresa,75,22:36,2026-12-30
-Igualada,82,22:06,2026-12-30
+town,minutes_by_train_from_the_fair,last_train_back_monday_to_thursday,last_train_back_friday,read_on
+L'Hospitalet de Llobregat,0,,,2026-12-30
+Barcelona,5,00:11,02:20,2026-12-30
+Cornellà de Llobregat,7,00:06,02:06,2026-12-30
+Sant Boi de Llobregat,12,00:06,02:06,2026-12-30
+Sant Andreu de la Barca,26,00:06,01:26,2026-12-30
+Martorell,33,00:06,01:26,2026-12-30
+Manresa,75,22:36,22:36,2026-12-30
+Igualada,82,22:06,22:06,2026-12-30
