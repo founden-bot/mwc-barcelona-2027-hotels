@@ -2,7 +2,7 @@
 
 **MWC 1 to 4 March 2027. Same halls: ICE 18 to 20 January, ISE 2 to 5 February, KubeCon 15 to 18 March, Seafood Expo 20 to 22 April.**
 
-You do not have to sleep in Barcelona itself. The fair has its own railway station, Europa | Fira, and direct trains leave it for towns that few visitors think of: Cornellà is 7 minutes away, Sant Boi 12 and Sant Andreu de la Barca 26. From Monday to Thursday the last one leaves the fair at 0:06, so dinner in the city still fits. With an MWC pass the ride to Cornellà and Sant Boi is free.
+You do not have to sleep in Barcelona itself. The fair has its own railway station, Europa | Fira, and direct trains leave it for towns that few visitors think of: Almeda in Cornellà is 7 minutes away, Sant Boi 12 and Sant Andreu de la Barca 26. From Monday to Thursday the last one leaves the fair at 0:06, so dinner in the city still fits. With an MWC pass the ride to Cornellà and Sant Boi is free.
 
 Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe. The sources are at the end.
 
@@ -12,18 +12,18 @@ This page in: [Deutsch](README.de.md) | [Français](README.fr.md) | [Nederlands]
 
 ## How far each town is from the fair, and the last train
 
-The fastest direct train from the station at the fair, and the last one of the evening, in the railway's own timetable for MWC. On the days of the other fairs the last trains are the same.
+The fastest direct train from the station at the fair, and the last one of the evening, in the railway's own timetable for MWC. Friday times are for 5 February, the last day of ISE.
 
-| Town | Direct train from the fair | Last train, Monday to Thursday |
-| --- | --- | --- |
-| L'Hospitalet de Llobregat | The halls themselves are here, on foot or by metro |  |
-| Barcelona | 5 min · Trains from Plaça d'Espanya, metro lines 1 and 3 | 00:11 |
-| Cornellà de Llobregat | 7 min | 00:06 |
-| Sant Boi de Llobregat | 12 min | 00:06 |
-| Sant Andreu de la Barca | 26 min | 00:06 |
-| Martorell | 33 min | 00:06 |
-| Manresa | 1 h 15 min | 22:36 |
-| Igualada | 1 h 22 min | 22:06 |
+| Town | Direct train from the fair | Last train, Monday to Thursday | Fridays |
+| --- | --- | --- | --- |
+| L'Hospitalet de Llobregat | The halls themselves are here, on foot or by metro |  |  |
+| Barcelona | 5 min · Trains from Plaça d'Espanya, metro lines 1 and 3 | 00:11 | 02:20 |
+| Cornellà de Llobregat | 7 min · Almeda (7 min), Cornellà Riera (9 min) | 00:06 | 02:06 |
+| Sant Boi de Llobregat | 12 min | 00:06 | 02:06 |
+| Sant Andreu de la Barca | 26 min | 00:06 | 01:26 |
+| Martorell | 33 min · Martorell Central | 00:06 | 01:26 |
+| Manresa | 1 h 15 min · Manresa-Alta | 22:36 | 22:36 |
+| Igualada | 1 h 22 min | 22:06 | 22:06 |
 
 ## What hotels say on their own websites
 
@@ -48,7 +48,7 @@ We read the websites of 31 hotels and hotel groups in and around Barcelona on 30
 
 **Is the train really free during MWC?** Within zone 1, yes. Everyone with an MWC pass gets a transport pass for the metro, the city buses and these trains, with one journey to or from the airport. Zone 1 reaches as far as Cornellà and Sant Boi. Beyond Sant Boi you need a ticket.
 
-**How often do the trains run?** Between 17:00 and 20:00, when the halls empty, 42 leave for Cornellà and Sant Boi and 24 for Sant Andreu de la Barca and Martorell. In the morning the first one to the fair leaves Martorell at 5:01, Sant Boi at 5:02 and Cornellà at 5:05.
+**How often do the trains run?** Between 17:00 and 20:00, when the halls empty, 42 leave for Cornellà and Sant Boi and 24 for Sant Andreu de la Barca and Martorell. In the morning the first one to the fair leaves Martorell at 5:01, Sant Boi at 5:02 and Cornellà Riera at 5:05. It stops at Almeda at 5:07.
 
 **Can I still have dinner in the city?** Yes. From Monday to Thursday the last direct train leaves Plaça d'Espanya at midnight and stops at the fair, Cornellà, Sant Boi, Sant Andreu de la Barca and Martorell. On Friday 5 February, during ISE, it runs until 2:00 to Cornellà and Sant Boi. To Manresa and Igualada you have to leave by 22:30 and 22:00.
 
