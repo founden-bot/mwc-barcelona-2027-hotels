@@ -2,7 +2,7 @@
 
 **MWC 1. bis 4. März 2027. In denselben Hallen: ICE 18. bis 20. Januar, ISE 2. bis 5. Februar, KubeCon 15. bis 18. März, Seafood Expo 20. bis 22. April.**
 
-Sie müssen nicht in Barcelona selbst wohnen. Die Messe hat einen eigenen Bahnhof, Europa | Fira, und von dort fahren direkte Züge in Orte, an die kaum ein Besucher denkt: Cornellà ist 7 Minuten entfernt, Sant Boi 12 und Sant Andreu de la Barca 26. Von Montag bis Donnerstag fährt der letzte um 0:06 Uhr an der Messe ab, ein Abendessen in der Stadt passt also noch. Mit einem MWC-Ticket ist die Fahrt nach Cornellà und Sant Boi kostenlos.
+Sie müssen nicht in Barcelona selbst wohnen. Die Messe hat einen eigenen Bahnhof, Europa | Fira, und von dort fahren direkte Züge in Orte, an die kaum ein Besucher denkt: Almeda in Cornellà ist 7 Minuten entfernt, Sant Boi 12 und Sant Andreu de la Barca 26. Von Montag bis Donnerstag fährt der letzte um 0:06 Uhr an der Messe ab, ein Abendessen in der Stadt passt also noch. Mit einem MWC-Ticket ist die Fahrt nach Cornellà und Sant Boi kostenlos.
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa. Die Quellen stehen am Ende.
 
@@ -12,18 +12,18 @@ Diese Seite auf: [English](README.md) | [Français](README.fr.md) | [Nederlands]
 
 ## Wie weit jeder Ort von der Messe ist, und der letzte Zug
 
-Der schnellste direkte Zug ab dem Bahnhof an der Messe und der letzte des Abends, laut Fahrplan der Bahn für den MWC. An den Tagen der anderen Messen sind die letzten Züge dieselben.
+Der schnellste direkte Zug ab dem Bahnhof an der Messe und der letzte des Abends, laut Fahrplan der Bahn für den MWC. Die Freitagszeiten gelten für den 5. Februar, den letzten Tag der ISE.
 
-| Ort | Direkter Zug ab der Messe | Letzter Zug, Montag bis Donnerstag |
-| --- | --- | --- |
-| L'Hospitalet de Llobregat | Hier stehen die Hallen selbst, zu Fuß oder mit der Metro |  |
-| Barcelona | 5 min · Züge ab Plaça d'Espanya, Metro 1 und 3 | 00:11 |
-| Cornellà de Llobregat | 7 min | 00:06 |
-| Sant Boi de Llobregat | 12 min | 00:06 |
-| Sant Andreu de la Barca | 26 min | 00:06 |
-| Martorell | 33 min | 00:06 |
-| Manresa | 1 h 15 min | 22:36 |
-| Igualada | 1 h 22 min | 22:06 |
+| Ort | Direkter Zug ab der Messe | Letzter Zug, Montag bis Donnerstag | Freitags |
+| --- | --- | --- | --- |
+| L'Hospitalet de Llobregat | Hier stehen die Hallen selbst, zu Fuß oder mit der Metro |  |  |
+| Barcelona | 5 min · Züge ab Plaça d'Espanya, Metro 1 und 3 | 00:11 | 02:20 |
+| Cornellà de Llobregat | 7 min · Almeda (7 min), Cornellà Riera (9 min) | 00:06 | 02:06 |
+| Sant Boi de Llobregat | 12 min | 00:06 | 02:06 |
+| Sant Andreu de la Barca | 26 min | 00:06 | 01:26 |
+| Martorell | 33 min · Martorell Central | 00:06 | 01:26 |
+| Manresa | 1 h 15 min · Manresa-Alta | 22:36 | 22:36 |
+| Igualada | 1 h 22 min | 22:06 | 22:06 |
 
 ## Was Hotels auf ihrer eigenen Website sagen
 
@@ -48,7 +48,7 @@ Am 30. Dezember 2026 haben wir die Websites von 31 Hotels und Hotelgruppen in un
 
 **Ist der Zug während des MWC wirklich kostenlos?** In Zone 1 ja. Wer ein MWC-Ticket hat, bekommt eine Fahrkarte für Metro, Stadtbusse und diese Züge, dazu eine Fahrt vom oder zum Flughafen. Zone 1 reicht bis Cornellà und Sant Boi. Hinter Sant Boi brauchen Sie eine Fahrkarte.
 
-**Wie oft fahren die Züge?** Zwischen 17 und 20 Uhr, wenn sich die Hallen leeren, fahren 42 nach Cornellà und Sant Boi und 24 nach Sant Andreu de la Barca und Martorell. Morgens fährt der erste zur Messe in Martorell um 5:01 Uhr ab, in Sant Boi um 5:02 Uhr und in Cornellà um 5:05 Uhr.
+**Wie oft fahren die Züge?** Zwischen 17 und 20 Uhr, wenn sich die Hallen leeren, fahren 42 nach Cornellà und Sant Boi und 24 nach Sant Andreu de la Barca und Martorell. Morgens fährt der erste zur Messe in Martorell um 5:01 Uhr ab, in Sant Boi um 5:02 Uhr und in Cornellà Riera um 5:05 Uhr. Um 5:07 Uhr hält er in Almeda.
 
 **Kann ich noch in der Stadt zu Abend essen?** Ja. Von Montag bis Donnerstag fährt der letzte direkte Zug um Mitternacht an der Plaça d'Espanya ab und hält an der Messe, in Cornellà, Sant Boi, Sant Andreu de la Barca und Martorell. Am Freitag, 5. Februar, während der ISE, geht es bis 2 Uhr nach Cornellà und Sant Boi. Nach Manresa und Igualada müssen Sie um 22:30 und 22:00 Uhr los.
 
