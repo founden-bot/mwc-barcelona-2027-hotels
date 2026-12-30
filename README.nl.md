@@ -2,7 +2,7 @@
 
 **MWC 1 tot en met 4 maart 2027. In dezelfde hallen: ICE 18 tot en met 20 januari, ISE 2 tot en met 5 februari, KubeCon 15 tot en met 18 maart, Seafood Expo 20 tot en met 22 april.**
 
-U hoeft niet in Barcelona zelf te slapen. De beurs heeft een eigen treinstation, Europa | Fira, en vandaar rijden directe treinen naar plaatsen waar weinig bezoekers aan denken: Cornellà is 7 minuten weg, Sant Boi 12 en Sant Andreu de la Barca 26. Van maandag tot en met donderdag vertrekt de laatste om 0:06 uur bij de beurs, dus u kunt nog in de stad eten. Met een MWC-ticket is de rit naar Cornellà en Sant Boi gratis.
+U hoeft niet in Barcelona zelf te slapen. De beurs heeft een eigen treinstation, Europa | Fira, en vandaar rijden directe treinen naar plaatsen waar weinig bezoekers aan denken: Almeda in Cornellà is 7 minuten weg, Sant Boi 12 en Sant Andreu de la Barca 26. Van maandag tot en met donderdag vertrekt de laatste om 0:06 uur bij de beurs, dus u kunt nog in de stad eten. Met een MWC-ticket is de rit naar Cornellà en Sant Boi gratis.
 
 Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa. De bronnen staan onderaan.
 
@@ -12,18 +12,18 @@ Deze pagina in het: [English](README.md) | [Deutsch](README.de.md) | [Français]
 
 ## Hoe ver elke plaats van de beurs is, en de laatste trein
 
-De snelste directe trein vanaf het station bij de beurs en de laatste van de avond, volgens de dienstregeling van de spoorlijn voor MWC. Op de dagen van de andere beurzen zijn de laatste treinen dezelfde.
+De snelste directe trein vanaf het station bij de beurs en de laatste van de avond, volgens de dienstregeling van de spoorlijn voor MWC. De vrijdagtijden gelden voor 5 februari, de laatste dag van ISE.
 
-| Plaats | Directe trein vanaf de beurs | Laatste trein, maandag tot en met donderdag |
-| --- | --- | --- |
-| L'Hospitalet de Llobregat | Hier staan de hallen zelf, lopend of met de metro |  |
-| Barcelona | 5 min · Treinen vanaf Plaça d'Espanya, metro 1 en 3 | 00:11 |
-| Cornellà de Llobregat | 7 min | 00:06 |
-| Sant Boi de Llobregat | 12 min | 00:06 |
-| Sant Andreu de la Barca | 26 min | 00:06 |
-| Martorell | 33 min | 00:06 |
-| Manresa | 1 h 15 min | 22:36 |
-| Igualada | 1 h 22 min | 22:06 |
+| Plaats | Directe trein vanaf de beurs | Laatste trein, maandag tot en met donderdag | Vrijdag |
+| --- | --- | --- | --- |
+| L'Hospitalet de Llobregat | Hier staan de hallen zelf, lopend of met de metro |  |  |
+| Barcelona | 5 min · Treinen vanaf Plaça d'Espanya, metro 1 en 3 | 00:11 | 02:20 |
+| Cornellà de Llobregat | 7 min · Almeda (7 min), Cornellà Riera (9 min) | 00:06 | 02:06 |
+| Sant Boi de Llobregat | 12 min | 00:06 | 02:06 |
+| Sant Andreu de la Barca | 26 min | 00:06 | 01:26 |
+| Martorell | 33 min · Martorell Central | 00:06 | 01:26 |
+| Manresa | 1 h 15 min · Manresa-Alta | 22:36 | 22:36 |
+| Igualada | 1 h 22 min | 22:06 | 22:06 |
 
 ## Wat hotels op hun eigen website zeggen
 
@@ -48,7 +48,7 @@ Op 30 december 2026 lazen we de websites van 31 hotels en hotelgroepen in en ron
 
 **Is de trein tijdens MWC echt gratis?** Binnen zone 1 wel. Iedereen met een MWC-ticket krijgt een vervoerspas voor de metro, de stadsbussen en deze treinen, met één rit van of naar het vliegveld. Zone 1 loopt tot en met Cornellà en Sant Boi. Voorbij Sant Boi hebt u een treinkaartje nodig.
 
-**Hoe vaak rijden de treinen?** Tussen 17:00 en 20:00 uur, als de hallen leeglopen, gaan er 42 naar Cornellà en Sant Boi en 24 naar Sant Andreu de la Barca en Martorell. 's Ochtends vertrekt de eerste naar de beurs om 5:01 uur uit Martorell, om 5:02 uur uit Sant Boi en om 5:05 uur uit Cornellà.
+**Hoe vaak rijden de treinen?** Tussen 17:00 en 20:00 uur, als de hallen leeglopen, gaan er 42 naar Cornellà en Sant Boi en 24 naar Sant Andreu de la Barca en Martorell. 's Ochtends vertrekt de eerste naar de beurs om 5:01 uur uit Martorell, om 5:02 uur uit Sant Boi en om 5:05 uur uit Cornellà Riera en om 5:07 uur uit Almeda.
 
 **Kan ik nog in de stad eten?** Ja. Van maandag tot en met donderdag vertrekt de laatste directe trein om middernacht van Plaça d'Espanya en stopt bij de beurs, in Cornellà, Sant Boi, Sant Andreu de la Barca en Martorell. Op vrijdag 5 februari, tijdens ISE, rijden ze tot 2:00 uur naar Cornellà en Sant Boi. Naar Manresa en Igualada moet u uiterlijk om 22:30 en 22:00 uur weg.
 
