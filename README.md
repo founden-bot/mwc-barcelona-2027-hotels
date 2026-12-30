@@ -79,3 +79,12 @@ The table as a file: [`towns.csv`](towns.csv). [CC BY 4.0](https://creativecommo
 - [Solar eclipse of 2 August 2027 in Spain: totality and hotel rooms left, town by town](https://github.com/founden-bot/solar-eclipse-2027-spain-hotels)
 - [Ryder Cup 2027 in Adare: 20 towns by distance and train](https://github.com/founden-bot/ryder-cup-2027-adare-hotels)
 - [Eurovision 2027 in Burgas and The Open in St Andrews: town by town](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left)
+
+## Related Jan to March 2027 European Boutique Hotel Guides
+
+- [Alpine Ski-Train Stopovers (6 Rail Gateways)](https://boutiqo.co/ski-stopovers-2027?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [Italy: Small Hotels That Fit Five in One Room](https://boutiqo.co/family-rooms/italy?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [Paris Independent Boutique Hotels](https://boutiqo.co/cities/paris?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull) & [Geneva](https://boutiqo.co/cities/geneva?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [Valentine's Weekend 2027 (Feb 12-15)](https://boutiqo.co/valentines-2027?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [January 2027 European City Breaks](https://boutiqo.co/january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
+- [Venice Carnival 2027](https://boutiqo.co/events/venice-carnival?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull) | [FOSDEM Brussels](https://boutiqo.co/events/fosdem-brussels?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull) | [Six Nations 2027](https://boutiqo.co/blog/six-nations-2027-hotels-every-match-weekend?utm_source=github&utm_medium=referral&utm_campaign=jan-mar-2027-pull)
